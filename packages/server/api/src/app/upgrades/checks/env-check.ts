@@ -15,7 +15,7 @@ function appMatches({ check }: { check: UpgradeEnvCheck }): UpgradeCheckMatch[] 
     if (!matches({ check, value: process.env[check.name] })) {
         return []
     }
-    return [{ subject: {}, detail: `${check.name} ${describe({ check })} on the app` }]
+    return [{ subject: { envVar: check.name }, detail: `${check.name} ${describe({ check })} on the app` }]
 }
 
 async function workerMatches({ check, platformId, log }: { check: UpgradeEnvCheck, platformId: string, log: FastifyBaseLogger }): Promise<UpgradeCheckMatch[]> {
@@ -31,7 +31,7 @@ async function workerMatches({ check, platformId, log }: { check: UpgradeEnvChec
             return !isNil(value) && matches({ check, value })
         })
         .map((worker) => ({
-            subject: { workerId: worker.id },
+            subject: { workerId: worker.id, envVar: check.name },
             detail: `${check.name} ${describe({ check })} on worker ${worker.id}`,
         }))
 }
