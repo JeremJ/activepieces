@@ -567,6 +567,9 @@
       "@activepieces/piece-front": [
         "packages/pieces/community/front/src/index.ts"
       ],
+      "@activepieces/piece-gainflow": [
+        "packages/pieces/community/gainflow/src/index.ts"
+      ],
       "@activepieces/piece-gameball": [
         "packages/pieces/community/gameball/src/index.ts"
       ],

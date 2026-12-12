@@ -3698,6 +3698,19 @@
         "vitest": "5.0.5",
       },
     },
+    "packages/pieces/community/gainflow": {
+      "name": "@activepieces/piece-gainflow",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+      },
+      "devDependencies": {
+        "tslib": "2.6.2",
+      },
+    },
     "packages/pieces/community/gameball": {
       "name": "@activepieces/piece-gameball",
       "version": "0.1.8",
@@ -12173,6 +12186,8 @@
     "@activepieces/piece-frill": ["@activepieces/piece-frill@workspace:packages/pieces/community/frill"],
 
     "@activepieces/piece-front": ["@activepieces/piece-front@workspace:packages/pieces/community/front"],
+
+    "@activepieces/piece-gainflow": ["@activepieces/piece-gainflow@workspace:packages/pieces/community/gainflow"],
 
     "@activepieces/piece-gameball": ["@activepieces/piece-gameball@workspace:packages/pieces/community/gameball"],
 
